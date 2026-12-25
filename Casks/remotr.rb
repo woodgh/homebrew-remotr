@@ -1,6 +1,6 @@
 cask "remotr" do
-  version "1.1.18"
-  sha256 "2d6ffb13d65dcb3e0cb7f51746ed049b98f9fac51c51b8a2fa542e2f7595bdfe"
+  version "1.1.25"
+  sha256 "77240b960e6b536d0fe2da84c81998ca194cf1eb3e7f62d7b0ece2ae4658d254"
 
   url "https://download.ducky.build/p/62810754-7260-44e3-b3e1-3b67d378bb1b/Remotr-v#{version}.dmg"
   name "Remotr"
